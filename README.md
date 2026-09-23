@@ -67,7 +67,7 @@ Files are named `hsk2-level-N` (HSK 2.0) and `hsk3-level-N` (HSK 3.0, 2026 sylla
 
 **Where the data comes from.** The lists come from the [drkameleon/complete-hsk-vocabulary](https://github.com/drkameleon/complete-hsk-vocabulary) dataset. Its HSK 3.0 tags for the 2026 syllabus were added in March 2026 and are still slightly short of the official counts, for example 294 of the 300 Level 1 words and 4,876 of 5,600 at 7–9. For exam-critical study, check against the [official syllabus PDF](https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf). For words with several readings, the card uses the most common one (着 → zhe, 行 → xíng) and lists the others in `other_readings`.
 
-**Regenerating.** Run [`scripts/build_vocab.py`](scripts/build_vocab.py) with [chinese-anki-builder](https://github.com/dcmshi/chinese-anki-builder) checked out next to this repo. The builder needs its `--wordlist` mode, which is in [PR #1](https://github.com/dcmshi/chinese-anki-builder/pull/1) until that merges.
+**Regenerating.** Run [`scripts/build_vocab.py`](scripts/build_vocab.py) with [chinese-anki-builder](https://github.com/dcmshi/chinese-anki-builder) checked out next to this repo. The builder needs its `--wordlist` mode (on `main` since [PR #1](https://github.com/dcmshi/chinese-anki-builder/pull/1)).
 
 ```bash
 uv run --project ../anki_deck_builder python scripts/build_vocab.py --builder ../anki_deck_builder
